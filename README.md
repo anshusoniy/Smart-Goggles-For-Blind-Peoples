@@ -52,10 +52,3 @@ The Smart Goggles for Blind People project is an Arduino-based safety system tha
 # 🚀 Working Principle
 
 The ultrasonic sensor continuously measures the distance between the goggles and nearby obstacles. If an obstacle comes within the predefined range, the Arduino activates the buzzer to alert the user.
-
----
-
-# 💻 Code
-
-```c
-// Add your Arduino code here
